@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797202374|2536458';
+const CACHE_VERSION = '1797202734|2886825';
 /** @type {string} */
 const CACHE_PREFIX = 'Whisker Front-sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
